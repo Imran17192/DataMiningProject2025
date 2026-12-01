@@ -1,10 +1,20 @@
-# Data Mining Project (SS2025)
+# Data Mining Project (SoSe 2025)
 
-Link zum GitHub-Repository: https://github.com/Imran17192/DataMiningProject2025
+End-to-end Data-Mining-Pipeline in Python: explorative Datenanalyse, Feature Engineering, Clustering und Klassifikation auf mehreren vorgegebenen Datensätzen. Entstanden im Teamprojekt des Moduls **Labor Data Mining und Maschinelles Lernen** an der Universität Kassel (Note 1,3).
+
+![PCA-Projektion von Datensatz x0](plots/PCA_Scatter_x0.png)
 
 ## Übersicht
 
-Dieses Projekt enthält die Daten und Skripte für den Projektteil des Moduls Data Mining im Sommersemester 2025.
+Die Pipeline ist in drei Teile gegliedert (`dm_part1`–`dm_part3` in `main.py`):
+
+| Teil | Inhalt | Verfahren |
+|---|---|---|
+| **1 – Vorverarbeitung** | Explorative Datenanalyse, Bereinigung, Ausreißerentfernung, Dimensionsreduktion | Pandas, PCA |
+| **2 – Unüberwachtes Lernen** | Clustering der Datensätze und Vergleich der Verfahren | Hierarchisches Clustering (single / complete / average linkage) mit Silhouette-Analyse, k-Means (Elbow-Methode), DBSCAN, Fuzzy C-Means, Mini-Batch k-Means, Gaussian Mixture (EM) |
+| **3 – Klassifikation** | Training mehrerer Klassifikatoren und Vorhersage auf Testdaten | SVM, logistische Regression, Gaussian Naive Bayes, k-NN; Ensemble per Mehrheitsentscheid |
+
+**Tech-Stack:** Python · NumPy · Pandas · scikit-learn · SciPy · scikit-fuzzy · Matplotlib · Seaborn
 
 ## Nutzung
 
