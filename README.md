@@ -14,6 +14,10 @@ Die Pipeline ist in drei Teile gegliedert (`dm_part1`–`dm_part3` in `main.py`)
 | **2 – Unüberwachtes Lernen** | Clustering der Datensätze und Vergleich der Verfahren | Hierarchisches Clustering (single / complete / average linkage) mit Silhouette-Analyse, k-Means (Elbow-Methode), DBSCAN, Fuzzy C-Means, Mini-Batch k-Means, Gaussian Mixture (EM) |
 | **3 – Klassifikation** | Training mehrerer Klassifikatoren und Vorhersage auf Testdaten | SVM, logistische Regression, Gaussian Naive Bayes, k-NN; Ensemble per Mehrheitsentscheid |
 
+**Ergebnis:** Auf dem Validierungsdatensatz erreicht die SVM eine Genauigkeit von 98,05 %, gefolgt von logistischer Regression (97,44 %), Gaussian Naive Bayes (97,30 %) und k-NN (95,13 %).
+
+**Team:** Marvin Fürstenberg, Arian Lojo, Imran Siddique – Analyse, Clustering und Klassifikation zu gleichen Teilen.
+
 **Tech-Stack:** Python · NumPy · Pandas · scikit-learn · SciPy · scikit-fuzzy · Matplotlib · Seaborn
 
 ## Nutzung
